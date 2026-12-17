@@ -10,7 +10,7 @@ I like projects where code is not just CRUD for the sake of CRUD, but actually s
 
 ---
 
-### 🛰️ [Hyperspectral Anomaly Detection Benchmark](https://github.com/IgorShal/had_comparison)
+### 🛰️ [Hyperspectral Anomaly Detection Benchmark](https://github.com/IgorShal/Hyperspectral-Anomaly-Detection-Benchmark)
 
 Benchmark comparing nine classical and deep learning methods for detecting anomalies in hyperspectral imagery across 14 scenes.
 
