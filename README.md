@@ -10,6 +10,18 @@ I like projects where code is not just CRUD for the sake of CRUD, but actually s
 
 ---
 
+### 🛰️ [Hyperspectral Anomaly Detection Benchmark](https://github.com/IgorShal/had_comparison)
+
+Benchmark comparing nine classical and deep learning methods for detecting anomalies in hyperspectral imagery across 14 scenes.
+
+- Evaluates pixel-level detection with ROC AUC and measures inference time
+- Includes scripts for preparing hyperspectral TIFF data and rerunning the benchmark
+- Provides an interactive report for comparing anomaly maps with ground-truth masks
+
+**Stack** — Python, PyTorch, NumPy, CUDA
+
+---
+
 ### 🧭 [SLAM Indoor](https://github.com/FIT-2023-SLAM-indoor/slam-indoor-code)
 
 The most technically complex university project I worked on: indoor 3D reconstruction / SLAM system for building a point cloud from images.
